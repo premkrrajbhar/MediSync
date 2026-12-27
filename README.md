@@ -1,4 +1,4 @@
-# MediSync
+# MediSync [![Version](https://img.shields.io/badge/version-v1.0.0-lightgreen.svg)](./CHANGELOG.md)
 
 MediSync is an Android medication management and reminder application developed using Flutter and Dart. It helps users manually organize medication instructions from their prescriptions, manage daily medication schedules, and track dose statuses through a simple and user-friendly interface.
 
@@ -83,5 +83,5 @@ This project is open-source software. Please refer to the [LICENSE](LICENSE) fil
 
 For questions, suggestions, or feedback, feel free to reach out:
 
-- **Email:** [YOUR_EMAIL]
-- **GitHub:** [YOUR_GITHUB_USERNAME](https://github.com/YOUR_GITHUB_USERNAME)
+- **Email:** [premkumarrajbhar22@gmail.com](mailto:premkumarrajbhar22@gmail.com)
+- **GitHub:** [premkrrajbhar](https://github.com/premkrrajbhar)
