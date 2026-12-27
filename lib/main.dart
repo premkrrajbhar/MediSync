@@ -53,7 +53,9 @@ class _MediSyncAppState extends State<MediSyncApp> {
         future: _load,
         builder: (context, snapshot) {
           if (snapshot.connectionState != ConnectionState.done) {
-            return const Scaffold(body: Center(child: CircularProgressIndicator()));
+            return const Scaffold(
+              body: Center(child: CircularProgressIndicator()),
+            );
           }
           return AppShell(store: _store);
         },
@@ -83,10 +85,13 @@ class _AppShellState extends State<AppShell> {
       ProfileScreen(store: widget.store),
     ];
     return Scaffold(
-      body: SafeArea(child: IndexedStack(index: _selectedIndex, children: screens)),
+      body: SafeArea(
+        child: IndexedStack(index: _selectedIndex, children: screens),
+      ),
       bottomNavigationBar: NavigationBar(
         selectedIndex: _selectedIndex,
-        onDestinationSelected: (index) => setState(() => _selectedIndex = index),
+        onDestinationSelected: (index) =>
+            setState(() => _selectedIndex = index),
         destinations: const [
           NavigationDestination(
             icon: Icon(Icons.grid_view_outlined),
