@@ -37,13 +37,13 @@ The application starts with an empty medication list. Users can manually add the
 **Step 1: Clone the repository**
 
 ```bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
+git clone https://github.com/premkrrajbhar/MediSync
 ```
 
 **Step 2: Navigate to the project folder**
 
 ```bash
-cd medisync
+cd MediSync
 ```
 
 **Step 3: Install Flutter dependencies**
